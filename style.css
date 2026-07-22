@@ -7,7 +7,15 @@
 }
 
 /* Whole page */
-
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    background: #16294f;
+    overscroll-behavior-y: none;
+}
 body {
     background:
     radial-gradient(circle at top, rgba(90,130,200,.12), transparent 45%),
