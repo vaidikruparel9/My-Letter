@@ -85,7 +85,7 @@ body {
 
     font-family:'Cormorant Garamond', serif;
 
-    font-size:110px;
+    font-size: clamp(4rem, 15vw, 8rem);
 
     font-weight:300;
 
@@ -352,5 +352,19 @@ body {
 
     text-shadow:
         0 0 30px rgba(255,255,255,0.18);
+
+}
+@media (max-width: 768px) {
+
+    .letter-card{
+        width:90%;
+        max-width:none;
+        padding:2.5rem;
+    }
+
+    .letter-card p{
+    font-size:1.15rem;
+    line-height:1.9;
+}
 
 }
